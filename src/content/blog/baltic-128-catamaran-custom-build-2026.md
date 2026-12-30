@@ -9,7 +9,7 @@ tags: ['游艇资讯', 'BoatShowChina', 'Baltic Yachts', 'Baltic 128 Catamaran',
 
 > 来源：BoatShowChina／上海国际游艇展（中国）｜原文刊于 2026-12-30
 > 原文链接：[Baltic Yachts 签约定制 39 米双体帆船，2029 年交付](https://www.boatshowchina.com/industry/archives/19813)
-> 原文作者：Kiki.Yu@informa.com
+> 原文作者：Kiki.Yu（Informa 编辑部）
 > 配图来源：Baltic Yachts / VPLP Design（官方新闻素材，经 Multihulls World 发布），图片版权归原作者及船厂所有
 
 芬兰 Baltic Yachts（巴尔蒂克游艇厂）签约建造一艘 39.1 米全定制双体帆船，交付时间定于 2029 年秋季。
